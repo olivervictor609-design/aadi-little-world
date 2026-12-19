@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aadi's Little World</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Lora&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #08090c;
+  color: #eee;
+  font-family: 'Lora', serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: radial-gradient(ellipse, #252631, #08090c 70%);
+}
+
+.small {
+  color: #aaa;
+  letter-spacing: 5px;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(42px, 10vw, 68px);
+  font-weight: 400;
+  color: #e0d6c5;
+  margin: 25px 0 10px;
+}
+
+.subtitle {
+  color: #bbb;
+  font-size: 15px;
+  font-style: italic;
+}
+
+button {
+  background: transparent;
+  color: #e5d8c0;
+  border: 1px solid #aaa18f;
+  padding: 15px 30px;
+  margin-top: 35px;
+  border-radius: 3px;
+  font-family: inherit;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e5d8c0;
+  color: #08090c;
+}
+
+section {
+  padding: 75px 22px;
+  max-width: 750px;
+  margin: auto;
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  color: #d9c9aa;
+  font-size: 38px;
+  font-weight: 400;
+}
+
+.letter {
+  display: none;
+  color: #d2d0cc;
+  line-height: 2.1;
+  font-size: 15px;
+  text-align: left;
+  animation: appear 2s ease;
+}
+
+.letter.show { display: block; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border: 1px solid #47434a;
+}
+
+footer {
+  padding: 55px 20px;
+  color: #c9b99e;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  color: #c8b9a5;
+  opacity: .55;
+  animation: float 9s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes float {
+  to { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="small">A special day for someone special</div>
+  <h1>Aadi's Little World</h1>
+  <p class="subtitle">To The One Who Means The World To Me ♡</p>
+  <p class="small">January 13</p>
+  <button onclick="openLetter()">OPEN YOUR SURPRISE ♡</button>
+</div>
+
+<section id="message" class="letter">
+  <h2>To My Aadi ♡</h2>
+
+  <p>Happy Birthday, My Love.</p>
+
+  <p>Today is not just another day. Today is the day someone truly special came into this world, someone who became such a beautiful part of my life in ways I could never fully explain.</p>
+
+  <p>Sometimes I think about our story, and I realize how special it is. We didn't start as lovers. We started as siblings, as two people who knew each other for a long time, shared moments, laughed together, and became familiar with each other's presence.</p>
+
+  <p>Then life took us in different directions. We spent time apart, and somehow, after everything, we found our way back to each other. We returned as siblings again, never knowing that one day our story would become something more beautiful.</p>
+
+  <p>And then came July 16. A date that will always have a special place in my heart. The day we became more than just two people who knew each other. The day a new chapter of our story began. I am so grateful that it happened.</p>
+
+  <p>I want you to know how much you mean to me. You are not just someone I talk to every day. You are someone whose presence makes ordinary moments feel special. Someone I can think about and instantly feel happy. Someone who makes my world a little warmer just by being in it.</p>
+
+  <p>I love the little things about you, even the things you might not notice about yourself. I love your personality, your way of speaking, your laughter, and all those little details that make you who you are. I hope you never forget how special you are.</p>
+
+  <p>I wish I could give you a gift that explains everything I feel, but even the most beautiful words sometimes aren't enough. So I hope this little surprise reminds you that you are appreciated, loved, and genuinely important to me.</p>
+
+  <p>On your birthday, I wish you happiness that never runs out, success in everything you work for, peace in your heart, good health, and dreams that come true one by one. I hope life surprises you with beautiful things and gives you countless reasons to smile.</p>
+
+  <p>I hope you always believe in yourself, even on the days when things feel difficult. Never forget how capable and wonderful you are. You deserve all the happiness this world can offer.</p>
+
+  <p>Thank you for being part of my story. Thank you for coming back into my life, for all the memories we've made, and for giving me a reason to look forward to creating many more.</p>
+
+  <p>If I could go back and choose the people I wanted to meet again, I would still hope our paths crossed. Because knowing you is something I wouldn't want to replace with anything else.</p>
+
+  <p>I don't know what every chapter of the future will look like, but I hope we get to fill many more pages with laughter, silly conversations, beautiful memories, and moments that we will remember for years.</p>
+
+  <p><b>Happy Birthday, Aadi. January 13.</b></p>
+
+  <p>You deserve the world, and I hope life gives you the very best of it.</p>
+
+  <p>Thank you for being you.</p>
+
+  <p><i>With all my love, always. ♡</i></p>
+</section>
+
+<section>
+  <h2>Our Little Memories</h2>
+  <p class="subtitle">A few moments I never want to forget.</p>
+
+  <div class="gallery">
+    <img src="photo1.jpg" alt="Memory 1">
+    <img src="photo2.jpg" alt="Memory 2">
+    <img src="photo3.jpg" alt="Memory 3">
+    <img src="photo4.jpg" alt="Memory 4">
+    <img src="photo5.jpg" alt="Memory 5">
+    <img src="photo6.jpg" alt="Memory 6">
+    <img src="photo7.jpg" alt="Memory 7">
+    <img src="photo8.jpg" alt="Memory 8">
+  </div>
+</section>
+
+<footer>
+  16.07 — Our New Beginning ♡
+  <p style="font-size:17px">You will always mean the world to me.</p>
+</footer>
+
+<script>
+function openLetter() {
+  document.getElementById('message').classList.add('show');
+  document.getElementById('message').scrollIntoView({
+    behavior: 'smooth'
+  });
+}
+
+function makeHeart() {
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.textContent = '♡';
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.fontSize = (14 + Math.random() * 20) + 'px';
+  heart.style.animationDuration = (6 + Math.random() * 6) + 's';
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 12000);
+}
+
+setInterval(makeHeart, 1100);
+</script>
+
+</body>
+</html>
